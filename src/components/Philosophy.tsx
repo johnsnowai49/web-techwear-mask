@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { Box, Cpu, Wind } from 'lucide-react';
 
 const Philosophy: React.FC = () => {
   return (
@@ -20,22 +21,22 @@ const Philosophy: React.FC = () => {
 
         <div className="md:col-span-8 flex flex-col gap-12">
           <p className="text-xl md:text-2xl text-slate-600 dark:text-gray-300 leading-relaxed font-light font-tc transition-colors duration-500">
-            在傳統與未來的交匯點，我們重新定義防護。我們的面具不只是屏障；它們是<span className="text-black dark:text-white font-normal border-b border-primary">城市武士</span>的新面孔。我們剝離多餘，只留下防禦的本質優雅。
+            侵略性的線條，手術級的精確。完美融合時尚與機能。
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <FeatureCard
-              icon="view_in_ar"
+              icon={<Box size={32} strokeWidth={1.5} />}
               title="模組化設計"
               desc="可自定義的外殼模組，實現個人化表達。"
             />
             <FeatureCard
-              icon="fingerprint"
+              icon={<Cpu size={32} strokeWidth={1.5} />}
               title="賽博美學"
               desc="預留模組化接口，供未來科技擴充。"
             />
             <FeatureCard
-              icon="air"
+              icon={<Wind size={32} strokeWidth={1.5} />}
               title="人體工學貼合"
               desc="透氣設計確保全天候配戴舒適。"
             />
@@ -46,9 +47,11 @@ const Philosophy: React.FC = () => {
   );
 };
 
-const FeatureCard: React.FC<{ icon: string; title: string; desc: string }> = ({ icon, title, desc }) => (
+const FeatureCard: React.FC<{ icon: React.ReactNode; title: string; desc: string }> = ({ icon, title, desc }) => (
   <div className="p-6 rounded bg-surface-light dark:bg-surface-dark border border-black/5 dark:border-white/5 hover:border-primary/50 transition-all duration-300 group cursor-default shadow-sm dark:shadow-none">
-    <span className="material-symbols-outlined text-black dark:text-white mb-4 group-hover:text-primary transition-colors text-3xl">{icon}</span>
+    <div className="text-black dark:text-white mb-4 group-hover:text-primary transition-colors flex items-center justify-start">
+      {icon}
+    </div>
     <h3 className="text-black dark:text-white font-bold mb-2 font-tc tracking-wide">{title}</h3>
     <p className="text-sm text-text-dim font-tc leading-relaxed">{desc}</p>
   </div>

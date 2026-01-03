@@ -53,7 +53,7 @@ const App: React.FC = () => {
         <Ambassadors />
       </main>
 
-      <Footer />
+      <Footer theme={theme} />
     </div>
   );
 };

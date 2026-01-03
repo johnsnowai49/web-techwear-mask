@@ -2,7 +2,13 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 
-const Footer: React.FC = () => {
+interface FooterProps {
+  theme: 'light' | 'dark';
+}
+
+const Footer: React.FC<FooterProps> = ({ theme }) => {
+  const footerLogoSrc = theme === 'dark' ? '/logo_white_500.png' : '/logo_black_500.png';
+
   return (
     <footer className="bg-slate-100 dark:bg-[#050505] border-t border-black/5 dark:border-white/5 pt-20 pb-10 transition-colors duration-500">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
@@ -12,8 +18,8 @@ const Footer: React.FC = () => {
               <div className="p-1 rounded bg-black/5 dark:bg-transparent">
                 <img
                   alt="MENPO Logo"
-                  className="w-6 h-6 object-contain dark:brightness-200 transition-all"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFko3oSOElYexgUO7-JM181GWjEzG3xgNQsNYOSmAtbjSibbNx9ff3DLVcqi5lN1d3zb5MabE4hWQPTzE8N6Qr_otfaCpkJjMGlLKdmNaOOSBGXJbC1ZINb3S0axx8i5y8K9kRQSETytIF8nDcY4CteEvuIBJbM-Q4bVcQSkk8a_9436bI0QvHJMuRgMawSIcRK_bWMxhyPJfqFkf8vV2NBmSixOw6Qzw4u5A3LE2zebrPqmsmpCONGm1mLmQmGMizppKt_p5ZJdk"
+                  className="w-6 h-6 object-contain transition-all"
+                  src={footerLogoSrc}
                 />
               </div>
               <h2 className="text-lg font-bold tracking-[0.2em] uppercase text-black dark:text-white">MENPO</h2>
@@ -61,7 +67,7 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center border-t border-black/5 dark:border-white/5 pt-10 text-[10px] text-text-dim tracking-widest font-mono uppercase">
-          <p>© 2023 MENPO INDUSTRIES. ALL RIGHTS RESERVED.</p>
+          <p>© 2026 MENPO INDUSTRIES. ALL RIGHTS RESERVED.</p>
           <div className="flex gap-8 mt-6 md:mt-0 font-tc tracking-widest">
             <span className="cursor-pointer hover:text-black dark:hover:text-white transition-colors">使用條款</span>
             <span className="cursor-pointer hover:text-black dark:hover:text-white transition-colors">隱私權政策</span>

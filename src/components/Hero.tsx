@@ -8,9 +8,9 @@ const Hero: React.FC = () => {
       {/* Background Image with breathing effect */}
       <div className="absolute inset-0 z-0">
         <div
-          className="w-full h-full bg-cover bg-center transition-all duration-[4s] ease-in-out animate-[pulse_6s_infinite]"
+          className="w-full h-full bg-cover bg-center transition-all duration-[4s] ease-in-out "
           style={{
-            backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCKR_vTU2KGrJieIzzDatnNJuCKBAjNK2obLKTFf1U-WtMgC99RITiZb-PrU62Zmh6sNIkVKYEu3Z3JvSInd4xgD6oHltl0VONli1UN7n3RJnSf7HtxNOTCnT9Mm2qyEtwsNvduyh7Uibj0c1CmBgEVq_iE_iiciNKP_k4TSu9XytIyOg0vRWfASWVtvarhT0bL-X5v6EDlHR6WqKb1N6LHxseRMacwNAhxAP2b_4nS9Fd6jT20GYSTdkxxo6p_E_TzMEuuKBUTxNg')",
+            backgroundImage: "url('/hero_full.png')",
             backgroundPosition: 'center 30%'
           }}
         ></div>

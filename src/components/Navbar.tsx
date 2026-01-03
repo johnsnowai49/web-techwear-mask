@@ -9,7 +9,7 @@ interface NavbarProps {
 }
 
 const Navbar: React.FC<NavbarProps> = ({ scrolled, theme, onToggleTheme }) => {
-  const logoSrc = theme === 'dark' ? '/logo_white.png' : '/logo_black.png';
+  const logoSrc = theme === 'dark' ? '/logo_white_500.png' : '/logo_black_500.png';
 
   return (
     <nav className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${scrolled ? 'bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md py-4 border-b border-black/5 dark:border-white/5' : 'bg-transparent py-6'}`}>
