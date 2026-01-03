@@ -7,7 +7,7 @@ import Philosophy from './components/Philosophy';
 import Deconstructed from './components/Deconstructed';
 import Ambassadors from './components/Ambassadors';
 import Footer from './components/Footer';
-import AIStylistAssistant from './components/AIStylistAssistant';
+
 
 const App: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -52,9 +52,6 @@ const App: React.FC = () => {
       </main>
 
       <Footer />
-
-      {/* Floating AI Assistant */}
-      <AIStylistAssistant />
     </div>
   );
 };
