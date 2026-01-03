@@ -36,6 +36,8 @@ const App: React.FC = () => {
   }, [theme]);
 
   const toggleTheme = () => {
+    console.log('toggleTheme called');
+    console.trace();
     setTheme(prev => prev === 'dark' ? 'light' : 'dark');
   };
 

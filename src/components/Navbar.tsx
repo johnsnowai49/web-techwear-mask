@@ -1,5 +1,6 @@
 
 import React from 'react';
+import ThemeToggle from './ThemeToggle';
 
 interface NavbarProps {
   scrolled: boolean;
@@ -26,7 +27,7 @@ const Navbar: React.FC<NavbarProps> = ({ scrolled, theme, onToggleTheme }) => {
             }}
           />
           <h1 className={`text-lg font-bold tracking-[0.1em] transition-colors duration-500 ${theme === 'dark' ? 'text-white' : 'text-black'}`}>
-            MENPO <span className={`font-tc font-light text-sm ml-2 hidden sm:inline transition-colors duration-500 ${theme === 'dark' ? 'text-white/60' : 'text-black/40'}`}>面甲</span>
+            MENPO
           </h1>
         </div>
 
@@ -40,19 +41,7 @@ const Navbar: React.FC<NavbarProps> = ({ scrolled, theme, onToggleTheme }) => {
           <div className="hidden md:block h-4 w-px bg-black/10 dark:bg-white/10 mx-2"></div>
 
           {/* Theme Toggle */}
-          <button
-            onClick={onToggleTheme}
-            className={`flex items-center justify-center w-10 h-10 rounded-full transition-all duration-300 border ${theme === 'dark' ? 'bg-white/5 border-white/10 hover:bg-white/15' : 'bg-black/5 border-black/10 hover:bg-black/15'}`}
-            title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
-          >
-            <span className={`material-symbols-outlined text-[20px] transition-all duration-500 ${theme === 'dark' ? 'text-yellow-400 rotate-0' : 'text-slate-700 rotate-[360deg]'}`}>
-              {theme === 'dark' ? 'light_mode' : 'dark_mode'}
-            </span>
-          </button>
-
-          <button className={`hidden md:flex items-center justify-center w-10 h-10 rounded transition-all duration-300 group backdrop-blur-sm border ${theme === 'dark' ? 'bg-white/10 border-white/10 hover:bg-primary' : 'bg-black/5 border-black/10 hover:bg-primary'}`}>
-            <span className={`material-symbols-outlined text-[20px] group-hover:scale-110 transition-transform ${theme === 'dark' ? 'text-white' : 'text-black group-hover:text-white'}`}>shopping_bag</span>
-          </button>
+          {/* <ThemeToggle theme={theme} onToggle={onToggleTheme} /> */}
 
           <button className={`md:hidden p-2 transition-colors duration-500 ${theme === 'dark' ? 'text-white' : 'text-black'}`}>
             <span className="material-symbols-outlined">menu</span>

@@ -1,5 +1,5 @@
 # Task: Debug Theme Toggle Issue
-**Status**: Draft
+**Status**: In Progress
 **Date**: 2026-01-03
 
 ## Description

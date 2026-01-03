@@ -1,20 +1,20 @@
-# Task: Replace Theme Toggle with Anime.js Implementation
-**Status**: Draft
+**Status**: Completed
 **Date**: 2026-01-03
 
 ## Description
 Remove the existing standard dark/light mode toggle button and replace it with a custom, animated button using `anime.js`. The design should align with the techwear/cyberpunk aesthetic of the site.
 
 ## Work Items
-- [ ] Install `animejs` and `@types/animejs`.
-- [ ] Remove the old theme toggle button from `src/components/Navbar.tsx`.
-- [ ] Create a new UI component (or inline code) for the animated toggle.
-- [ ] Implement `anime.js` animation for the toggle state (e.g., transition between sun/moon or data/glitch effect).
-- [ ] Ensure the toggle functionality (state update) is preserved and synced with the animation.
+- [x] Install `animejs` and `@types/animejs`.
+- [x] Remove the old theme toggle button from `src/components/Navbar.tsx`.
+- [x] Create a new UI component (or inline code) for the animated toggle.
+- [x] Implement `anime.js` animation for the toggle state (e.g., transition between sun/moon or data/glitch effect).
+- [x] Ensure the toggle functionality (state update) is preserved and synced with the animation.
 
 ## Implementation Notes
-- Will use `useRef` to target the button elements for `anime.js`.
-- Design concept: A mechanical or digital switch that animates on click.
+- Created `src/components/ThemeToggle.tsx` containing the SVG and animation logic.
+- Used `animejs/lib/anime.es.js` for proper ES module import.
+- Integrated `ThemeToggle` into `Navbar.tsx`.
 
 ## Verification
 - Button triggers theme change.
