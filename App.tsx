@@ -15,7 +15,7 @@ const App: React.FC = () => {
     // Check local storage or system preference
     const saved = localStorage.getItem('menpo-theme');
     if (saved === 'light' || saved === 'dark') return saved;
-    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'dark'; // Default to dark as per original aesthetic
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   });
 
   useEffect(() => {
@@ -23,7 +23,7 @@ const App: React.FC = () => {
       setScrolled(window.scrollY > 50);
     };
     window.addEventListener('scroll', handleScroll);
-    
+
     // Update HTML class
     if (theme === 'dark') {
       document.documentElement.classList.add('dark');
@@ -42,7 +42,7 @@ const App: React.FC = () => {
   return (
     <div className="min-h-screen bg-background-light dark:bg-background-dark text-black dark:text-white selection:bg-primary transition-colors duration-500">
       <Navbar scrolled={scrolled} theme={theme} onToggleTheme={toggleTheme} />
-      
+
       <main>
         <Hero />
         <MarqueeSection />
@@ -52,7 +52,7 @@ const App: React.FC = () => {
       </main>
 
       <Footer />
-      
+
       {/* Floating AI Assistant */}
       <AIStylistAssistant />
     </div>
