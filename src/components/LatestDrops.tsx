@@ -22,7 +22,7 @@ const products = [
 
 const LatestDrops: React.FC = () => {
   return (
-    <section className="py-24 px-6 md:px-12 lg:px-24 max-w-[1440px] mx-auto">
+    <section id="section-collection" className="py-24 px-6 md:px-12 lg:px-24 max-w-[1440px] mx-auto">
       <div className="flex flex-col gap-12">
         <div className="flex flex-col md:flex-row justify-between items-end gap-4">
           <div>
@@ -33,7 +33,7 @@ const LatestDrops: React.FC = () => {
             查看完整系列
           </button>
         </div>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {products.map((p) => (
             <div key={p.id} className="group cursor-pointer">
@@ -41,8 +41,8 @@ const LatestDrops: React.FC = () => {
                 <div className={`absolute top-6 left-6 z-10 text-white text-[10px] font-bold px-3 py-1.5 uppercase tracking-[0.2em] font-tc backdrop-blur-md ${p.id === '01' ? 'bg-primary/90' : 'bg-white/10'}`}>
                   {p.badge}
                 </div>
-                <div 
-                  className="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" 
+                <div
+                  className="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-110"
                   style={{ backgroundImage: `url('${p.image}')` }}
                 ></div>
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">

@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { ChevronDown } from 'lucide-react';
 
 const Hero: React.FC = () => {
   return (
@@ -32,10 +33,6 @@ const Hero: React.FC = () => {
             </p>
           </div>
         </div>
-      </div>
-
-      <div className="absolute bottom-8 right-8 md:right-12 hidden md:flex flex-col items-end gap-2 text-white/50 animate-bounce">
-        <span className="material-symbols-outlined text-sm">keyboard_arrow_down</span>
       </div>
     </header>
   );

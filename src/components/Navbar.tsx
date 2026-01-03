@@ -32,9 +32,9 @@ const Navbar: React.FC<NavbarProps> = ({ scrolled, theme, onToggleTheme }) => {
         </div>
 
         <div className="hidden md:flex items-center gap-8">
-          <a className={`text-sm font-medium hover:text-primary transition-colors tracking-widest font-tc ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`} href="#">系列收藏</a>
-          <a className={`text-sm font-medium hover:text-primary transition-colors tracking-widest font-tc ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`} href="#">模組配件</a>
-          <a className={`text-sm font-medium hover:text-primary transition-colors tracking-widest font-tc ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`} href="#">關於品牌</a>
+          <a className={`text-sm font-medium hover:text-primary transition-colors tracking-widest font-tc ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`} href="#section-collection">系列收藏</a>
+          <a className={`text-sm font-medium hover:text-primary transition-colors tracking-widest font-tc ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`} href="#section-accessories">模組配件</a>
+          <a className={`text-sm font-medium hover:text-primary transition-colors tracking-widest font-tc ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`} href="#section-brand">關於品牌</a>
         </div>
 
         <div className="flex items-center gap-2 sm:gap-4">
